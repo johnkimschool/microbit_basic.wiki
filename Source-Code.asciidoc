@@ -1,6 +1,9 @@
 Welcome to the microbit_basic wiki!
 
-1.  소셜임팩트 창출을 위한 마이크로비트 입력 Input 기능
+----
+ 소셜임팩트 창출을 위한 마이크로비트 입력 Input 기능
+----
+
 
 https://makecode.microbit.org/_dtsLuPYDtYH7[버튼 테스트]
 
@@ -8,7 +11,10 @@ https://makecode.microbit.org/_esCAHdcJVPdf[가위, 바위, 보 게임]
 
 https://makecode.microbit.org/_fJrHkRapYTxP[가위,바위,보 게임_공정]
 
-2. 소셜임팩트 창출을 위한 마이크로비트 무선 통신 기능 Radio
+----
+소셜임팩트 창출을 위한 마이크로비트 무선 통신 기능 Radio
+----
+
 
 https://makecode.microbit.org/_FLKdCWLMqXwm[마음 받기_R]
 
@@ -16,4 +22,7 @@ https://makecode.microbit.org/_RCcU1RWeuFbp[마음 전하기_S]
 
 https://makecode.microbit.org/_eoHbsUCdCiyh[퀴즈 마스타]
 
-3. 
+----
+소셜임팩트 창출을 위한 BE 마이크로비트 확장 보드  
+----
+ 
