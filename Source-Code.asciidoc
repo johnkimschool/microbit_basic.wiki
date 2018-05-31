@@ -34,10 +34,15 @@ https://makecode.microbit.org/_9h019vifP8xh[LED Blink]
 
 https://makecode.microbit.org/_HfuWkV4Rv8yK[무선 조종 굴삭기_LED Test]
 
+https://makecode.microbit.org/_MEtF5Pd7HbLy[무선 조종 굴삭기_소리테스트]
+
 https://makecode.microbit.org/_F9hP34067TEk[무선 조종 굴삭기_모터테스트]
 
 https://makecode.microbit.org/_dYfAmiiHeUzD[무선 조종 굴삭기_조정기S]
 
 https://makecode.microbit.org/_eqghiV3jrAHk[무선 조종 굴삭기_몸체R]
 
+----
+음성 명령 인식 굴삭기 만들기를 통한 소셜임팩트 창출 아이디어 구안하기
+----
 
