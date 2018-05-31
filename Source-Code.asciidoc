@@ -2,7 +2,7 @@ Welcome to the microbit_basic wiki!
 
 [ButtonTest](https://makecode.microbit.org/_bDshyoKXDFtJ)
 
-[가위 바위 보-공정 아이디어 적용]  https://makecode.microbit.org/_fJrHkRapYTxP[공정 게임_가위,바위,보]
+https://makecode.microbit.org/_fJrHkRapYTxP[가위,바위,보 게임]
 
 [마음 받기_R] (https://makecode.microbit.org/_FLKdCWLMqXwm)
 
