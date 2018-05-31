@@ -5,3 +5,5 @@ Welcome to the microbit_basic wiki!
 [마음 받기_R] (https://makecode.microbit.org/_FLKdCWLMqXwm)
 
 [마음 전하기_S] https://makecode.microbit.org/_AWCLE26Fc2Ww
+
+https://makecode.microbit.org/_eoHbsUCdCiyh[퀴즈 마스타]
