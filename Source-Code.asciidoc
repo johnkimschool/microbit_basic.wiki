@@ -1,6 +1,6 @@
 Welcome to the microbit_basic wiki!
 
-1. 소셜임팩트 창출을 위한 마이크로비트 입력 Input 기능
+1.  소셜임팩트 창출을 위한 마이크로비트 입력 Input 기능
 
 https://makecode.microbit.org/_dtsLuPYDtYH7[버튼 테스트]
 
