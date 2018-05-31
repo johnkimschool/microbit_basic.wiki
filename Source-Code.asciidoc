@@ -32,6 +32,8 @@ https://makecode.microbit.org/_9h019vifP8xh[LED Blink]
 무선 조종 굴삭기 만들기를 통한 소셜임팩트 창출 아이디어 구안하기
 ----
 
+https://makecode.microbit.org/_HfuWkV4Rv8yK[무선 굴삭기_LED Test]
+
 https://makecode.microbit.org/_dYfAmiiHeUzD[무선 조종 굴삭기_조정기S]
 
 https://makecode.microbit.org/_eqghiV3jrAHk[무선 조종 굴삭기_몸체R]
