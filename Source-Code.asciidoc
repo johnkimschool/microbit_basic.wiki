@@ -15,7 +15,7 @@ https://makecode.microbit.org/_fJrHkRapYTxP[가위,바위,보 게임_공정]
 소셜임팩트 창출을 위한 마이크로비트 무선 통신 기능 Radio
 ----
 
-
+https://makecode.microbit.org/_W14H396TMMMW[무선 조정 굴삭기_몸체R]
 https://makecode.microbit.org/_FLKdCWLMqXwm[마음 받기_R]
 
 https://makecode.microbit.org/_RCcU1RWeuFbp[마음 전하기_S]
